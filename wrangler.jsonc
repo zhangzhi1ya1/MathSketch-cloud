@@ -1,0 +1,13 @@
+﻿{
+  "name": "mathsketch-lite",
+  "main": "dist/server/index.js",
+  "compatibility_date": "2026-12-13",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "vars": {
+    "LOCAL_MODEL": "false",
+    "MODEL_BASE_URL": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "MODEL_NAME": "qwen-flash",
+    "MODEL_BOOTSTRAP_ENABLED": "false"
+  }
+}
