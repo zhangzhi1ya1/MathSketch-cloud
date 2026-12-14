@@ -11,7 +11,6 @@
   const image = get("result-image");
   let busy = false;
   const objectURLs = new Set();
-  const bridgeOrigin = "https://mathsketch-lite-app-20261208.aurora-ray-3672.chatgpt.site";
   const localBridge = false;
   const bridgeNetworkHint = "请先在这台电脑启动 MathSketch，并允许此网页访问本地网络后重试。";
 

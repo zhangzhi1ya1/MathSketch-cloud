@@ -1,7 +1,7 @@
 /** One published, owner-private frontend may reach this machine's loopback app.
  * This is an origin allowlist, not a public tunnel or browser permission bypass.
  */
-export const SITE_ORIGIN = 'https://mathsketch-lite-app-20261208.aurora-ray-3672.chatgpt.site';
+export const SITE_ORIGIN = 'https://mathsketch-lite.zhangzhi1ya1.workers.dev';
 export function bridgeTarget(url: URL): boolean {
   return url.protocol === 'http:' && !url.username && !url.password
     && ['127.0.0.1:8001', 'localhost:8001'].includes(url.host);
